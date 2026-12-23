@@ -1,0 +1,9 @@
+# Dependências para rodar o main.py (Python 3.12)
+# Versões mínimas. Testado com: scikit-learn 1.9.1, pandas 3.0.6, matplotlib 3.11.2.
+# Para reprodutibilidade total, troque pelas versões exatas do seu ambiente:
+#   python -m pip freeze | findstr /i "numpy pandas scikit-learn matplotlib"   (Windows)
+#   python -m pip freeze | grep -iE "numpy|pandas|scikit-learn|matplotlib"       (Linux/Mac)
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+matplotlib>=3.8

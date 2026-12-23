@@ -1,0 +1,16 @@
+# Dados do Kaggle: NÃO versionar (veja as regras da competição)
+*.csv
+*.xls
+*.xlsx
+*.zip
+data/*
+!data/.gitkeep
+
+# Notebook de estudo (não publicado)
+analise.ipynb
+.ipynb_checkpoints/
+
+# Ambientes e caches
+.venv/
+__pycache__/
+.DS_Store
