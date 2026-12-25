@@ -194,10 +194,6 @@ Com validação cruzada e variando a regularização C (0,01 a 10), a logística
 - Testar tratamento de outliers e outros modelos (por exemplo, florestas e gradient boosting).
 - Repetir o processo com o dataset *Home Credit Default Risk*.
 
-## Como este projeto foi feito
-
-Projeto de aprendizado construído de forma incremental, com apoio de um tutor de IA (explicações, revisão e parte do código). Executei o código e conferi os resultados; todos os números vêm da execução.
-
 ## Referências
 
 - Competição *Give Me Some Credit* — Kaggle.
